@@ -116,15 +116,6 @@ The app will be at: http://localhost:5173
 
 ---
 
-## Login Credentials
-
-| Field    | Value                        |
-|----------|------------------------------|
-| Email    | nivethitha1131@gmail.com     |
-| Password | Nive!@#1131                  |
-
----
-
 ## Features
 
 | Page       | Features                                                         |
